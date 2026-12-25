@@ -10,8 +10,8 @@ I'm an Electronics and Communication Engineering graduate (B.Tech, 2025) current
 - Log analysis and SIEM concepts
 
 ## B.Tech projects
-- **Performance Analysis and Low-Power Design of Voltage Level-Up Shifters** — compared nine CMOS designs in LTspice XVII at 90 nm; the Wilson current-mirror design had the lowest reported average power (1,281.7333 nW, 7 transistors). Team project with P. Abhigna and G. Suresh Nitin.
-- **Temperature-Controlled Entry and Face Mask Detection** — COVID-19 entry-screening prototype using Arduino Uno, MLX90614 contactless temperature sensor and Python face-mask detection (94% accuracy reported in the project presentation). Team project with G. Suresh Nitin and I. Vineesha.
+- **Performance Analysis and Low-Power Design of Voltage Level-Up Shifters** — compared nine CMOS designs in LTspice XVII at 90 nm; the Wilson current-mirror design had the lowest reported average power (1,281.7333 nW, 7 transistors). Team project.
+- **Temperature-Controlled Entry and Face Mask Detection** — COVID-19 entry-screening prototype using Arduino Uno, MLX90614 contactless temperature sensor and Python face-mask detection (94% accuracy reported in the project presentation). Team project.
 - **Arduino-Based Auto Street Light Intensity Controller** — design combining an LDR light sensor, DS3231 RTC and Arduino Uno for ambient-light and time-based street-light control.
 
 ## Connect
