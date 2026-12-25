@@ -1,3 +1,5 @@
+<img src="profile.jpg" width="160" alt="Vadla Pavan Chary" />
+
 # Hi, I'm Vadla Pavan Chary 👋
 
 **Aspiring SOC Analyst · ECE '25 · Hyderabad**
